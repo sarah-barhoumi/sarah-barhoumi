@@ -1,16 +1,21 @@
-## Hi there 👋
+# Sarah Barhoumi
 
-<!--
-**sarah-barhoumi/sarah-barhoumi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Étudiante en M2 Signal, Image, Vision (SIV), Université de Rennes**
+Je cherche un stage en IA et vision par ordinateur.
 
-Here are some ideas to get you started:
+## Domaines
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Vision par ordinateur** : détection d'objets (YOLOv8), segmentation, OCR
+- **Deep learning** : PyTorch, CNN, CNN-LSTM, EEGNet
+- **Traitement du signal** : EEG, signaux biomédicaux
+- **Systèmes embarqués** : ESP32, Flask
+
+## Projets (en cours de publication)
+
+- Détection et lecture de cotes sur des schémas techniques (YOLOv8, OCR)
+- Détection de crises d'épilepsie sur EEG, jeu de données CHB-MIT (PyTorch, EEGNet)
+- Mini-projet vision : segmentation ou super-résolution (PyTorch)
+
+## Outils
+
+Python · PyTorch · OpenCV · NumPy · scikit-learn · Git
