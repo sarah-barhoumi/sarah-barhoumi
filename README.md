@@ -1,21 +1,25 @@
 # Sarah Barhoumi
 
-**Étudiante en M2 Signal, Image, Vision (SIV), Université de Rennes**
-Je cherche un stage en IA et vision par ordinateur.
+**Master's student (M2) in Signal, Image and Vision, University of Rennes**
 
-## Domaines
+I am looking for an internship in AI and computer vision.
 
-- **Vision par ordinateur** : détection d'objets (YOLOv8), segmentation, OCR
-- **Deep learning** : PyTorch, CNN, CNN-LSTM, EEGNet
-- **Traitement du signal** : EEG, signaux biomédicaux
-- **Systèmes embarqués** : ESP32, Flask
+## Areas
 
-## Projets (en cours de publication)
+- **Computer vision**: object detection (YOLOv8), segmentation, OCR
+- **Deep learning**: PyTorch, CNN, CNN-LSTM, EEGNet
+- **Signal processing**: EEG, biomedical signals
+- **Embedded systems**: ESP32, Flask
 
-- Détection et lecture de cotes sur des schémas techniques (YOLOv8, OCR)
-- Détection de crises d'épilepsie sur EEG, jeu de données CHB-MIT (PyTorch, EEGNet)
-- Mini-projet vision : segmentation ou super-résolution (PyTorch)
+## Projects
 
-## Outils
+- [**EEG seizure detection**](https://github.com/sarah-barhoumi/eeg-seizure-detection): EEGNet and CNN-LSTM compared on one patient of the public CHB-MIT dataset. Both detect 7 of 7 seizures on recordings unseen in training (PyTorch)
+
+**Coming next**
+
+- Detecting and reading dimensions on technical drawings (YOLOv8, OCR)
+- Computer vision mini-project: segmentation or super-resolution (PyTorch)
+
+## Tools
 
 Python · PyTorch · OpenCV · NumPy · scikit-learn · Git
